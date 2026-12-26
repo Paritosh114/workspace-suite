@@ -1,14 +1,14 @@
+![Workspace — All-in-One Business Management Suite](docs/cover.jpg)
+
 # Workspace — All-in-One Business Management Suite
 
 > Everything your business needs. One powerful workspace.
 
-**Workspace** is a SaaS business-management platform I built and operate under TapCards LLC. It brings the tools a small business juggles across many apps — **Project Management, Accounting, HRM, CRM, POS, and Product Management** — into a single dashboard.
+**Workspace** is a SaaS business-management platform I launched and run under TapCards LLC. It brings the tools a small business juggles across many apps — **Project Management, Accounting, HRM, CRM, POS, and Product Management** — into a single dashboard.
 
-🔗 **Live:** [workspace.tapcardss.com](https://workspace.tapcardss.com)
+> This repository is a **case study** of a commercial product. It runs on a licensed commercial platform that I customise, extend and operate. The source isn't published here. It documents what the platform does and my role.
 
-> This repository is a **case study** — the product is commercial, so the source isn't published here. It documents what the platform does and my role.
-
-![Workspace home](docs/home.jpg)
+![Workspace modules: projects, accounting, HRM, CRM, POS and products](docs/home.jpg)
 
 ---
 
@@ -24,7 +24,7 @@
 
 ## My role
 
-Founder & full-stack engineer — product direction, setup and configuration of the module suite, branding, deployment, and ongoing operations. Delivered as a multi-tenant SaaS with a public marketing site, pricing, and self-serve onboarding.
+Founder of TapCards LLC. I lead product direction, setup and configuration of the module suite, branding, deployment, and ongoing operations. Delivered as a multi-tenant SaaS with a public marketing site, pricing, and self-serve onboarding.
 
 ## Tech
 
@@ -32,4 +32,4 @@ Founder & full-stack engineer — product direction, setup and configuration of 
 
 ---
 
-<sub>Built & operated by me, founder of TapCards LLC.</sub>
+<sub>Run, customised and extended by me, founder of TapCards LLC.</sub>
