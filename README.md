@@ -24,7 +24,7 @@
 
 ## My role
 
-Founder of TapCards LLC. I lead product direction, setup and configuration of the module suite, branding, deployment, and ongoing operations. Delivered as a multi-tenant SaaS with a public marketing site, pricing, and self-serve onboarding.
+Founder, TapCards LLC. I lead product direction, setup and configuration of the module suite, branding, deployment, and ongoing operations. Delivered as a multi-tenant SaaS with a public marketing site, pricing, and self-serve onboarding.
 
 ## Tech
 
